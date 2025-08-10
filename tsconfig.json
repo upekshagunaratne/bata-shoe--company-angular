@@ -13,8 +13,14 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "nodenext",              // CHANGED
+    "moduleResolution": "nodenext",    // ADD THIS
+    "esModuleInterop": true,           // ADD THIS
+    "allowSyntheticDefaultImports": true,  // ADD THIS
+    "resolveJsonModule": true          // ADD THIS
   },
+  
+  
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
